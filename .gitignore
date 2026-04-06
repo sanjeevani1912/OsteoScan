@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific (Old PDF files/College files)
+*.pdf
+*.txt
+!requirements.txt
+!osteoscan_report.txt
+
+# Large Model weights (Optional: keep if you want to push to GitHub with LFS, 
+# otherwise uncomment the next line to ignore)
+# *.pth
+
+# Results
+# confusion_matrix.png
+# training_history.png
