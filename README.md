@@ -38,7 +38,7 @@ The model utilizes a two-stage processing pipeline:
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/yourusername/OsteoScan.git
+    git clone https://github.com/Sanjeevani1912/OsteoScan.git
     cd OsteoScan
     ```
 
